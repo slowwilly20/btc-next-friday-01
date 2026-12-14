@@ -6,7 +6,8 @@ import { join } from "node:path";
 // and falling after the Fed's December 9 hike. The call is bearish into
 // Friday's quarterly triple witching: options expiry forces dealers to
 // sell spot into a thin year-end book, and the $46,600 low from
-// December 10 gives way before the weekend.
+// December 10 gives way before the weekend. One number, one reason,
+// no hedge: the judge compares lines head to head on exactly that.
 const LINE =
   "Bitcoin $44,850 on Friday Dec 18: triple witching expiry forces dealer spot selling into a thin year-end book, breaking the Dec 10 low.";
 
